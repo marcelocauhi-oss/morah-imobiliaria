@@ -1,0 +1,2 @@
+const SB_URL='https://alylndyvgarjitsotacq.supabase.co';
+const SB_KEY='sb_publishable_BuwDmT_KYfFqNRahVIHETQ_VLE4jQkq';
