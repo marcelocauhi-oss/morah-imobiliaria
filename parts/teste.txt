@@ -1,0 +1,2 @@
+    <button class="btn btn-line btn-sm" onclick="pT('cadastro')">Cadastrar / editar</button>
+    <button class="btn btn-line btn-sm" onclick="exportBackup()">Baixar backup</button>
